@@ -7,3 +7,6 @@ The Furry Fandom is a fast growing fandom with new furs joining everyday. Most o
 
 ## Goal:
 Furry Street wants to connect the platforms to make sharing creative content, hosting fur-meets and meeting others easier.
+
+## Mission:
+The mission of Furry Street is to build a website to connect the fandom.
