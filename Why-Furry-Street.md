@@ -11,4 +11,4 @@ The Furry Fandom is a fast growing fandom with new furs joining everyday. Most o
 Open Anthro Projects wants to connect the fandom to make sharing creative content, hosting fur-meets and meeting others easier.
 
 ## Mission:
-The mission of Open Anthro Projects is to build a community website/platform to connect the fandom.
+The mission of Open Anthro Projects is to build a community website/platform that suits the needs of the fandom to connect our fandom.
